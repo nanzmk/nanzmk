@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there my name is Joana, nice to meet you. Dont forget to follow me
 
 <!--
 **nanzmk/nanzmk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
